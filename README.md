@@ -1,29 +1,72 @@
-# CSS-Animations
+# Cubo CSS
 
-Cubo 3D feito em HTML, CSS e JS: as faces são montadas e animadas com transformações 3D e `@keyframes` do CSS, e um pouco de JavaScript dispara as rotações pelos botões.
+Um cubo 3D feito com transformações e `@keyframes` do CSS, girado por botões.
+
+![HTML5](https://img.shields.io/badge/HTML5-e34f26?logo=html5&logoColor=white)
+![CSS 3D](https://img.shields.io/badge/CSS-transforma%C3%A7%C3%B5es%203D-1572b6)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue)](LICENSE)
+
+![Cubo colorido semitransparente no meio da rotação, abaixo dos três botões](docs/images/cubo.png)
+
+[Ver outros projetos no hub](https://skti-dev.github.io/portfolio-vue-3/)
+
+## Sobre
+
+Projeto de estudo de CSS 3D: o desenho e a animação são todos do CSS, e o JavaScript só adiciona e remove classes. Não precisa de instalação, conta nem chave.
+
+| Facilidade de uso | Status |
+|---|---|
+| Código pra estudo | Estudo |
 
 ## Funcionalidades
 
-- Cubo com quatro faces laterais semitransparentes (vermelha, verde, azul e laranja) posicionadas com `transform-style: preserve-3d`, `translateZ` e `rotateY`.
-- Três botões de animação, cada uma com duração de 3 segundos:
-  - **RodarX 360º**: gira o cubo 360° no eixo X.
-  - **RodarY 360º**: gira o cubo 360° no eixo Y.
-  - **Rodar**: gira nos eixos X e Y ao mesmo tempo.
+- Cubo de quatro faces laterais semitransparentes (vermelha, verde, azul e laranja), montado com `transform-style: preserve-3d`, `translate` e `rotateY`.
+- Três animações de 3 segundos:
+  - **RodarX 360º**: gira no eixo X.
+  - **RodarY 360º**: gira no eixo Y.
+  - **Rodar**: gira nos dois eixos ao mesmo tempo.
+
+## Imagens
+
+| Começo do giro | Perto do fim |
+|---|---|
+| ![Cubo com a face laranja à mostra, levemente inclinado](docs/images/frente.png) | ![Cubo visto de quina, com as faces coloridas sobrepostas](docs/images/verso.png) |
+
+## Como usar
+
+### Rodar localmente
+
+Requisitos: um navegador moderno.
+
+```bash
+git clone https://github.com/skti-dev/CSS-Cube.git
+cd CSS-Cube
+```
+
+Abra o arquivo `cubo.html` no navegador (duplo clique) e clique nos botões.
+
+## Configuração
+
+Não há variáveis de ambiente.
 
 ## Stack
 
 - HTML
 - CSS (transformações 3D e `@keyframes`)
-- JavaScript puro (apenas adiciona e remove as classes de animação)
+- JavaScript puro
 
-Tudo está em um único arquivo, `cubo.html`, sem dependências nem etapa de build.
+## Estrutura
 
-## Como abrir
-
-1. Clone ou baixe o repositório.
-2. Abra o arquivo `cubo.html` em qualquer navegador moderno (duplo clique ou arraste o arquivo para uma janela do navegador).
-3. Clique nos botões para ver as rotações.
+```
+cubo.html       # a página inteira: marcação, estilos e script
+docs/images/    # capturas usadas neste README
+```
 
 ## Licença
 
-Distribuído sob a licença MIT. Veja [`LICENSE`](LICENSE).
+Código sob a licença MIT. Veja [`LICENSE`](LICENSE).
+
+---
+
+Feito por [Augusto Seabra](https://github.com/skti-dev) · parte do [hub de projetos](https://skti-dev.github.io/portfolio-vue-3/)
